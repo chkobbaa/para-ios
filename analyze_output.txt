@@ -1,0 +1,5 @@
+Analyzing medfinder...                                          
+
+   info - Unnecessary braces in a string interpolation - lib\services\availability_repository.dart:137:12 - unnecessary_brace_in_string_interps
+   info - Unnecessary braces in a string interpolation - lib\services\availability_repository.dart:137:52 - unnecessary_brace_in_string_interps
+
